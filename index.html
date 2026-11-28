@@ -650,7 +650,7 @@
           <div class="admin-card">
             <h3><i class="fa-solid fa-calendar-check" style="color:var(--teal)"></i> 1. 학원 운영 일정 · 카카오톡 링크</h3>
             <div class="form-row"><label>카카오톡 오픈채팅 또는 채널 주소 (URL)</label><input type="text" id="admKakaoUrl" placeholder="예: https://pf.kakao.com/_xiAsxjX"></div>
-            <div class="form-row"><label>메인 화면 상단 한 줄 공지 (비워두면 숨김)</label><input type="text" id="admHeroNotice" placeholder="예: 11월 신규 개강반 모집 중입니다."></div>
+            <div class="form-row"><label>메인 화면 상단 한 줄 공지 (비워두면 숨김)</label><input type="text" id="admHeroNotice" placeholder="예: 12월 신규 개강반 모집 중입니다."></div>
             <div class="form-row"><label>시간표 하단 운영 안내 문구</label><textarea id="admScheduleNotice"></textarea></div>
             <button class="button" type="button" onclick="saveNotices()">설정 적용 (미리보기)</button>
           </div>
@@ -660,7 +660,7 @@
             <p style="margin:-6px 0 12px;color:var(--muted);font-size:12px">기본 파일명은 <code>assets/poster1.png</code>, <code>assets/poster2.png</code> 입니다. GitHub에 같은 이름으로 덮어쓰거나 아래에서 제목·사진을 변경할 수 있습니다.</p>
             <div class="form-row">
               <label>포스터 1 제목 (PC 좌측 / 모바일 상단)</label>
-              <input type="text" id="admPoster1Title" placeholder="예: 11월 개강 프로그램 안내 (1)">
+              <input type="text" id="admPoster1Title" placeholder="예: 12월 개강 프로그램 안내 (1)">
             </div>
             <div class="form-row">
               <label>포스터 1 이미지 경로 또는 파일 선택</label>
@@ -672,7 +672,7 @@
             </div>
             <div class="form-row">
               <label>포스터 2 제목 (PC 우측 / 모바일 하단)</label>
-              <input type="text" id="admPoster2Title" placeholder="예: 11월 수업 시간표 안내 (2)">
+              <input type="text" id="admPoster2Title" placeholder="예: 12월 수업 시간표 안내 (2)">
             </div>
             <div class="form-row">
               <label>포스터 2 이미지 경로 또는 파일 선택</label>
@@ -854,10 +854,10 @@
             "poster2": "assets/poster2.png"
       },
       "notices": {
-            "heroBanner": "11월 신규 개강반 모집 중입니다",
+            "heroBanner": "12월 신규 개강반 모집 중입니다",
             "scheduleNotice": "평일 그룹 수업 : 상담 후 개설 · 입반 전 상담 필수",
-            "poster1Title": "11월 초등 프로그램",
-            "poster2Title": "11월 중·고등 프로그램",
+            "poster1Title": "12월 초등 프로그램",
+            "poster2Title": "12월 중·고등 프로그램",
             "reviewNote": "※ 카드를 클릭하면 전체 내용과 첨부된 사진을 자세히 보실 수 있습니다."
       },
       "reviews": [
@@ -1755,9 +1755,9 @@
       document.getElementById('admHeroNotice').value = SITE_DATA.notices.heroBanner || '';
       document.getElementById('admScheduleNotice').value = SITE_DATA.notices.scheduleNotice || '';
 
-      document.getElementById('admPoster1Title').value = SITE_DATA.notices.poster1Title || '11월 프로그램 및 개강 안내 (1)';
+      document.getElementById('admPoster1Title').value = SITE_DATA.notices.poster1Title || '12월 프로그램 및 개강 안내 (1)';
       document.getElementById('admPoster1Img').value = SITE_DATA.images.poster1 || 'assets/poster1.png';
-      document.getElementById('admPoster2Title').value = SITE_DATA.notices.poster2Title || '11월 과정별 상세 시간표 (2)';
+      document.getElementById('admPoster2Title').value = SITE_DATA.notices.poster2Title || '12월 과정별 상세 시간표 (2)';
       document.getElementById('admPoster2Img').value = SITE_DATA.images.poster2 || 'assets/poster2.png';
 
       document.getElementById('admReviewList').innerHTML = SITE_DATA.reviews.map((r, i) => `
